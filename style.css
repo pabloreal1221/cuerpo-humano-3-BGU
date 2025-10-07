@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #b2ebf2, #e1f5fe);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #0288d1;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  width: 100px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.instrucciones {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+main {
+  margin-top: 30px;
+}
+
+#juego {
+  background: white;
+  border-radius: 15px;
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: 0 0 10px gray;
+}
+
+#opciones button {
+  display: block;
+  width: 60%;
+  margin: 10px auto;
+  padding: 10px;
+  background-color: #0288d1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#opciones button:hover {
+  background-color: #01579b;
+}
+
+#siguiente {
+  margin-top: 15px;
+  background-color: #4caf50;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#explicacion {
+  margin-top: 15px;
+  font-style: italic;
+  color: #333;
+}
+
+#tabla-puntos {
+  background-color: #b3e5fc;
+  border-radius: 10px;
+  width: 220px;
+  margin: 20px auto;
+  padding: 10px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #0288d1;
+  color: white;
+}

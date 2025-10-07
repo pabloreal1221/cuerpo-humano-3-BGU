@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego: El Cuerpo Humano - Mahanaym</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="https://lh6.googleusercontent.com/proxy/aKGm0S1toyG_jO4NHOLY8C92igQwnjNNjg4h3qD2O0zr8oZkqUbThXwkMTeRAX08DPJnPdRwCEKl-DnApFIiDCMeJbQunQH2SVMTyD7HjJR5Eoh2URjarLG3X6-FdRb3" alt="Logo Mahanaym" class="logo">
+    <h1>Juego Educativo: El Cuerpo Humano</h1>
+    <p class="autores">Creado por: <strong>Pablo Real</strong> y <strong>Jose Aldaz</strong></p>
+    <p class="instrucciones">
+      🧠 Responde correctamente las preguntas sobre el cuerpo humano para avanzar de nivel.  
+      Ganas puntos por respuestas correctas y pierdes por errores. ¡Demuestra tu conocimiento!
+    </p>
+  </header>
+
+  <main>
+    <section id="juego">
+      <h2 id="nivel">Nivel 1</h2>
+      <p id="pregunta"></p>
+      <div id="opciones"></div>
+      <button id="siguiente" disabled>Siguiente</button>
+      <p id="explicacion"></p>
+    </section>
+
+    <section id="tabla-puntos">
+      <h3>Tabla de Puntos</h3>
+      <p>✅ Aciertos: <span id="aciertos">0</span></p>
+      <p>❌ Errores: <span id="errores">0</span></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mahanaym | Desarrollado por Pablo Real y José Aldaz</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
